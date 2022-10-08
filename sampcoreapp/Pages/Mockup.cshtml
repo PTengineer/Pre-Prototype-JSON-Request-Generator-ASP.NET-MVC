@@ -1,0 +1,26 @@
+﻿@page
+@model AppTools.Pages.MockupModel
+@{
+    ViewData["Title"] = "Prepare Mockup Order";
+}
+
+<p>Test Input Field:</p>
+<form method="post">
+    <div asp-validation-summary="All"></div>
+    @*-Name:
+    <input asp-for="Something!.Name" />*@
+    
+    <label asp-for="OrderData.SeqNoValue">Test Num</label>
+    <input type="text" asp-for="OrderData.SeqNoValue" class="tstr-0"/>
+    <span asp-validation-for="OrderData.SeqNoValue"></span>
+
+    <label asp-for="OrderData.NumCount">Test Qty</label>
+    <input asp-for="OrderData.NumCount" class="tstr-0"/>
+    <span asp-validation-for="OrderData.NumCount"></span>
+    
+    <input type="submit" asp-page-handler="Test"/>
+</form>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+}
