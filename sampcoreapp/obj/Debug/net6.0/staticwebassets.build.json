@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "dnS1hfzewbMZWNJDPR3EfT5ncqovO74zWCAKXSCwnWU=",
+  "Hash": "ExUKSdplfbeN66i/s41QLk/sHGulg53jEMQsvo+jzhg=",
   "Source": "sampcoreapp",
   "BasePath": "_content/sampcoreapp",
   "Mode": "Default",
@@ -66,6 +66,23 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "D:\\vsProjTuts\\SampProj\\sampcoreapp\\wwwroot\\css\\styles.css",
+      "SourceId": "sampcoreapp",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\vsProjTuts\\SampProj\\sampcoreapp\\wwwroot\\",
+      "BasePath": "_content/sampcoreapp",
+      "RelativePath": "css/styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\styles.css"
     },
     {
       "Identity": "D:\\vsProjTuts\\SampProj\\sampcoreapp\\wwwroot\\favicon.ico",
