@@ -16,35 +16,31 @@ public class Expander {
 
         for (int i = 0; i < (howmany); i++) {
             vals[i] = ++startvalue;
-            
-            //Console.WriteLine(vals[i]); //test
+
         }
         
         //Array.ForEach(vals, Console.WriteLine);
-        Console.WriteLine($" ==> { string.Join(", ", vals)}");
+        Console.WriteLine($" ==> { string.Join(", ", vals)}"); //test
 
         //int lastUsed =  // Last used value in array
 
     }
 
     // Iterates the numeric end section of a string by a defined amount of times
-    public string NextAlphNum(int howmany, string startvalue)
+    public void NextAlphNum(int howmany, string startvalue)
     {
-        //int i = 1;
-        //new array
         string[] aVals = new string[howmany];
-        
-        //loop it
+
         for (int i = 0; i < (howmany); i++) {
-            //assign to array
             aVals[i] = Regex.Replace(startvalue, "[0-9]+$", match => (long.Parse(match.Value) + (i+1)).ToString($"D{match.Length}"));;
             
         }        
         
-        Console.WriteLine($" ==> { string.Join(", ", aVals)}");
+        Console.WriteLine($" ==> { string.Join(", ", aVals)}"); //test
+        Console.WriteLine($"Last value: {aVals[howmany-1]}");//print last value
 
         //generate next in sequence from input
-        return Regex.Replace(startvalue, "[0-9]+$", match => (long.Parse(match.Value) + 1).ToString($"D{match.Length}"));
+        // Regex.Replace(startvalue, "[0-9]+$", match => (long.Parse(match.Value) + 1).ToString($"D{match.Length}"));
 
     }
     

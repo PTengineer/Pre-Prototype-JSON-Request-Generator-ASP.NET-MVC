@@ -24,3 +24,4 @@ D:\vsProjTuts\SampProj\sampcoreapp\obj\Debug\net6.0\refint\sampcoreapp.dll
 D:\vsProjTuts\SampProj\sampcoreapp\obj\Debug\net6.0\sampcoreapp.pdb
 D:\vsProjTuts\SampProj\sampcoreapp\obj\Debug\net6.0\sampcoreapp.genruntimeconfig.cache
 D:\vsProjTuts\SampProj\sampcoreapp\obj\Debug\net6.0\ref\sampcoreapp.dll
+D:\vsProjTuts\SampProj\sampcoreapp\bin\Debug\net6.0\TestFile\test.json

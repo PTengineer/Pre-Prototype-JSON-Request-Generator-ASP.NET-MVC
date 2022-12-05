@@ -1,0 +1,83 @@
+{
+  "Data": {
+    "major": [
+      {
+        "id": "the1first",
+        "minor": [
+          {
+            "id": "next2",
+            "median": [
+              {
+                "id": "main-anoth3r",
+                "label": "mlbl-unsure1026",
+                "upper": [
+                  {
+                    "id": "separated",
+                    "label": "ulbl-dunno1026",
+                    "uuid": "d8e02d56-2648-49a3-bf97-6be8f1204f38",
+                    "availability_zone": "nova",
+                    "hostname": "test.novalocal",
+                    "launch_index": 0,
+                    "array0": [],
+                    "array1": [
+                      "low"
+                    ],
+                    "array3": [
+                      "low",
+                      "high",
+                      "mid"
+                    ],
+                    "object0": {},
+                    "object1": {
+                      "value": "low",
+                      "role": "some"
+                    },
+                    "name": "test"
+                  }
+                ],
+                "layer": [
+                  {
+                    "id": "thisone",
+                    "findme": "replace",
+                    "expdate": "2023-05-16"
+                    "quantity": 3,
+                    "complex": [
+                      {
+                        "id": "bxy3991z",
+                        "serial": 456879
+                      },
+                      {
+                        "id": "bxy3992z",
+                        "serial": 456880
+                      },
+                      {
+                        "id": "bxy3993z",
+                        "serial": 456881
+                      }
+                    ]
+                  },
+                  {
+                    "id": "nextone",
+                    "findme": "keeper",
+                    "expdate": "2025-11-02"
+                    "quantity": 2,
+                    "complex": [
+                      {
+                        "id": "zz1A3651",
+                        "serial": 984183
+                      },
+                      {
+                        "id": "zz1A3652",
+                        "serial": 984184
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

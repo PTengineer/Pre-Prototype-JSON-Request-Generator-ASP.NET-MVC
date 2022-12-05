@@ -36,7 +36,7 @@ namespace AppTools.Pages
             testExpand.IterateValue(OrderData.NumCount, OrderData.SeqNoValue);
 
             /*Console.WriteLine($"Values {SeqNoValue} and {NumCount} were posted"); //test*/
-            Console.WriteLine(testExpand.NextAlphNum(5, "bx6y9845"));
+            testExpand.NextAlphNum(OrderData.NumCount, "bx6y9845");
 
             return RedirectToAction("Get");
         }
