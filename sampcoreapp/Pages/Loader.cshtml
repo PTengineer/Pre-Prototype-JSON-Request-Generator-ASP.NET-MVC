@@ -6,3 +6,21 @@
 
 <p>Paste or Upload:</p>
 @* Upload field to select a JSON file plus a text area to paste a JSON string for use by jsOps class *@
+<form method="post">
+    <div asp-validation-summary="All"></div>
+    
+    <label asp-for="JSONinpt.PasteJSON">Paste JSON</label>
+    <input type="text" asp-for="JSONinpt.PasteJSON" class="tstr-0"/>
+    <span asp-validation-for="JSONinpt.PasteJSON"></span>
+
+@* Additional field for file upload selection
+    <label asp-for="JSONinpt.FileHere">Test Qty</label>
+    <input asp-for="JSONinpt.FileHere" class="tstr-0"/>
+    <span asp-validation-for="JSONinpt.FileHere"></span>
+*@    
+    <input type="submit" asp-page-handler="Tpaste"/>
+</form>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+}
