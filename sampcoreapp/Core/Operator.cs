@@ -5,7 +5,6 @@ using System.Text.RegularExpressions;
 
 namespace AppTools.Core;
 
-public class Operator {
-    // read and analyze either pasted JSON content or uploaded file
+public class jsOps {
     
 }

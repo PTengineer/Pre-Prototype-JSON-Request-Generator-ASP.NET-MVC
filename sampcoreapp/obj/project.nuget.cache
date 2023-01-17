@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hlkmgsWQcSgdmGryb21aFsa4q+pBAnrVH5GqUkwAEsB4g35K2P6em1+47FndMbRPbDStN5sUzmXKW+kdGYM5iQ==",
+  "dgSpecHash": "7REFEJGJKX15vRAjtdxdIor79ivzDeWnWC0x9NfNDZKVJ6opggI48sSw5vJr9sriyYU7mtod2GTxkal7gb4sHw==",
   "success": true,
-  "projectFilePath": "D:\\vsProjects\\SampProj\\sampcoreapp\\sampcoreapp.csproj",
+  "projectFilePath": "D:\\vsProjTuts\\SampProj\\sampcoreapp\\sampcoreapp.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
