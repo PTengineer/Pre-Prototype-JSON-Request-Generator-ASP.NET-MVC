@@ -12,14 +12,26 @@
     <label asp-for="JSONinpt.PasteJSON">Paste JSON</label>
     <input type="text" asp-for="JSONinpt.PasteJSON" class="tstr-0"/>
     <span asp-validation-for="JSONinpt.PasteJSON"></span>
-
-@* Additional field for file upload selection
-    <label asp-for="JSONinpt.FileHere">Test Qty</label>
-    <input asp-for="JSONinpt.FileHere" class="tstr-0"/>
-    <span asp-validation-for="JSONinpt.FileHere"></span>
-*@    
+  
     <input type="submit" asp-page-handler="Tpaste"/>
 </form>
+
+<form enctype="multipart/form-data" method="post">
+    <dl>
+        <dt>
+            <label asp-for="JSONinpt.FormFile">File Upload</label>
+        </dt>
+        <dd>
+            <input asp-for="JSONinpt.FormFile" type="file" />
+            <span asp-validation-for="JSONinpt.FormFile"></span>
+        </dd>
+    </dl>
+    <input asp-page-handler="Upload" type="submit" value="Upload" />
+</form>
+
+<p class="result">
+    @Model.Result
+</p>
 
 @section Scripts {
 <partial name="_ValidationScriptsPartial" />
