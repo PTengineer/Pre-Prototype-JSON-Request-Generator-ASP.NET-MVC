@@ -24,7 +24,7 @@ namespace AppTools.Pages
         }
 
         [BindProperty]
-        public JSONinpt? JSONinpt { get; set; }
+        public JSONinpt JSONinpt { get; set; } = null!;
         public string Result { get; private set; } = string.Empty;
         public void OnGet()
         {
