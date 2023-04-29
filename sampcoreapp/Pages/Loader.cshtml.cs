@@ -33,8 +33,9 @@ namespace AppTools.Pages
         /* Write Pasted JSON content to "pasted.json" */
         public async Task<IActionResult> OnPostTpaste(JSONinpt jSONinpt)    
         {
-            if (!ModelState.IsValid)
+            if (string.IsNullOrEmpty(JSONinpt.PasteJSON))
             {
+                //ModelState.AddModelError("PasteJSON", "Please fill the PasteJSON field.");
                 return Page();
             }
             
@@ -48,9 +49,13 @@ namespace AppTools.Pages
         /* Write Uploaded JSON file to "temp.json" */
         public async Task<IActionResult> OnPostUploadAsync()
         {
-            if (!ModelState.IsValid)
+
+            // ModelState.Remove(nameof(JSONinpt.PasteJSON));
+
+            if (JSONinpt.FormFile == null)
             {
                 Result = "Please correct the form.";
+                //ModelState.AddModelError("FormFile", "Please choose file to upload.");
 
                 return Page();
             }
@@ -92,6 +97,7 @@ namespace AppTools.Pages
                 //await FileUpload.FormFile.CopyToAsync(fileStream);
             }
 
+            /* Modify to return page() updated JSON either displayed in text block or as file download - SK */
             return RedirectToPage("./Index");
         }
 

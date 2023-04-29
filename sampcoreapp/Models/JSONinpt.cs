@@ -7,7 +7,7 @@ public class JSONinpt {
     // Adjust for expected JSON length 2097152 
     // Unecessary to validate JSON characters via regex, if it parses it passes
     //[RegularExpression(@"^[A-Z]+[a-zA-Z0-9.\s-]*$")]
-    [Required]
+    
     [StringLength(1000000)]
     public string PasteJSON {get; set; } = string.Empty;
 
