@@ -40,8 +40,15 @@ namespace AppTools.Pages
 
             return RedirectToAction("Get");
         }
+
+        public IActionResult OnPostMethodTest()    
+        {
+            SketchPad testOperate = new SketchPad();
+            testOperate.ParseAnalyze();
+            return Page();
+        }
     }
-    public class TestThat {
+/*     public class TestThat {
         static void SubTest() {
             Expander testExpand = new Expander();
 
@@ -51,5 +58,5 @@ namespace AppTools.Pages
             System.Diagnostics.Debug.WriteLine("does this write anywhere?"); //test
         }
 
-    }
+    } */
 }

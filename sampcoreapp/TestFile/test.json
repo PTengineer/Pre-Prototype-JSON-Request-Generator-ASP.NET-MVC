@@ -1,4 +1,4 @@
-{
+  {
   "Data": {
     "major": [
       {
@@ -39,7 +39,7 @@
                   {
                     "id": "thisone",
                     "findme": "replace",
-                    "expdate": "2023-05-16"
+                    "expdate": "2023-05-16",
                     "quantity": 3,
                     "complex": [
                       {
@@ -59,7 +59,7 @@
                   {
                     "id": "nextone",
                     "findme": "keeper",
-                    "expdate": "2025-11-02"
+                    "expdate": "2025-11-02",
                     "quantity": 2,
                     "complex": [
                       {
