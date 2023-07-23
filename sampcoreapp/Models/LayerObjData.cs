@@ -2,8 +2,11 @@ using System.ComponentModel.DataAnnotations;
 
 namespace AppTools.Models;
 
+public class LayerArr {
+    public string[]? Layer { get; set; }
+}
 public class LayerObjData {
-// The layer array object to be filled by a serializer class named 'generator'
+// The layer obj array to be filled by a serializer class named 'generator'
     public string? ID { get; set; }
     public string? FindMe { get; set; }
     public DateTimeOffset ExpDate { get; set; }
