@@ -21,7 +21,7 @@ namespace AppTools.Pages
         }
         
         /*OrderData testOData = new OrderData();*/
-        public IActionResult OnPostTest(OrderData orderData)    
+        public IActionResult OnPostTest(OrderData orderData)
         {
             Console.WriteLine($"\nPreValid {OrderData.SeqNoValue} and {OrderData.NumCount} were posted"); //test
             if (!ModelState.IsValid)

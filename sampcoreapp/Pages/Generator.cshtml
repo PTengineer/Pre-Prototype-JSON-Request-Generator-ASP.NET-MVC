@@ -1,0 +1,39 @@
+@page
+@model AppTools.Pages.GeneratorModel
+@*using System.Text.Encodings.Web*@
+@{
+    ViewData["Title"] = "Generate a JSON Object Array";
+}
+
+<p>Generate a Predefined JSON Object Array Based on Inputed Values:</p>
+@* Text fields which contain values to be used for Generator *@
+<form method="post">
+    <div asp-validation-summary="All"></div>
+    
+    <label asp-for="LayerObjData.ID">Layer ID</label>
+    <input type="text" asp-for="LayerObjData.ID" class="tstr-0"/>
+    <span asp-validation-for="LayerObjData.ID"></span>
+
+    <label asp-for="LayerObjData.FindMe">Layer FindMe</label>
+    <input type="text" asp-for="LayerObjData.FindMe" class="tstr-0"/>
+    <span asp-validation-for="LayerObjData.FindMe"></span>
+
+    <label asp-for="GenSerialJSON.DateStr">Layer ExpDate</label>
+    <input type="date" asp-for="GenSerialJSON.DateStr" class="tstr-0"/>
+    <span asp-validation-for="GenSerialJSON.DateStr"></span>
+
+    <input type="submit" asp-page-handler="GenSerial"/>
+</form>
+
+<p>Resulting Serialized JSON:</p>
+@* Display a Text Box that contains the geneated serialized JSON indented *@
+
+@Html.TextAreaFor(m => m.OutputJ, new { @readonly = true, @style = "color:red", cols="60", rows="13" })
+
+<div style="white-space:pre;">
+<p>@ViewData["genOutJson"]</p>
+</div>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+}
