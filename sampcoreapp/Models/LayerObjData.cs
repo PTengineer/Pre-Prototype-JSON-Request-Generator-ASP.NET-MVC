@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
+
 namespace AppTools.Models;
 
 public class LayerArr {
@@ -7,6 +8,7 @@ public class LayerArr {
 }
 public class LayerObjData {
 // The layer obj array to be filled by a serializer class named 'generator'
+
     public string? ID { get; set; }
     public string? FindMe { get; set; }
     public string? ExpDate { get; set; }

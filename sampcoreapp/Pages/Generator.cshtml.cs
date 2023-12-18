@@ -40,10 +40,11 @@ namespace AppTools.Pages
                 return Page();
             }
             
+            // Consider a utility function that returns empty for invalid date time or string - or 0 for integer    
             DateTime dt;
             string dtResult = string.Empty;
             string format = "yyyy-MM-dd";
-            CultureInfo provider = new CultureInfo("en-US", true);
+            CultureInfo provider = new("en-US", true);
             // DateTime utcDate = DateTime.UtcNow;
             if (!string.IsNullOrEmpty(GenSerialJSON.DateStr))
             {
@@ -56,7 +57,7 @@ namespace AppTools.Pages
             }
 
 
-            LayerObjData layerObj = new LayerObjData
+            LayerObjData layerObj = new()
             {
                 ID = layerObjData.ID,
                 FindMe = layerObjData.FindMe,
