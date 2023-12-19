@@ -167,7 +167,7 @@ namespace AppTools.Utilities
                         $"The file exceeds {megabyteSizeLimit:N1} MB.");
                     }
                     else if (!IsValidFileExtensionAndSignature(
-                        contentDisposition.FileName.Value, memoryStream, 
+                        contentDisposition.FileName.Value!, memoryStream, 
                         permittedExtensions))
                     {
                         modelState.AddModelError("File",
