@@ -1,0 +1,41 @@
+{
+  "Date": "2019-08-01T00:00:00",
+  "Temperature": 25,
+  "Summary": "Hot",
+  "DatesAvailable": [
+    "2019-08-01T00:00:00",
+    "2019-08-02T00:00:00"
+  ],
+  "layer": [
+    {
+     "id": "thisone",
+     "findme": "replace",
+     "expdate": "2023-05-16",
+     "quantity": 3,
+     "complex": [
+        {
+          "id": "bxy3991z",
+          "serial": 456879
+        },
+        {
+          "id": "bxy3992z",
+          "serial": 456880
+        },
+        {
+          "id": "bxy3993z",
+          "serial": 456881
+        }
+      ]
+    }
+  ],
+  "TemperatureRanges": {
+      "Cold": {
+          "High": 20,
+          "Low": -10
+      },
+      "Hot": {
+          "High": 60,
+          "Low": 20
+      }
+  }
+}
