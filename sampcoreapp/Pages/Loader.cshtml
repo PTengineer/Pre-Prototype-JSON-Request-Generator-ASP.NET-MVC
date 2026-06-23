@@ -1,0 +1,40 @@
+﻿@page
+@model AppTools.Pages.LoaderModel
+@{
+    ViewData["Title"] = "Input JSON Data";
+}
+
+<p>Paste or Upload:</p>
+@* Upload field to select a JSON file plus a text area to paste a JSON string for use by jsOps class *@
+<form method="post">
+    <div asp-validation-summary="All"></div>
+    
+
+    <label asp-for="JSONinpt.PasteJSON">Paste JSON</label>
+    <input type="text" asp-for="JSONinpt.PasteJSON" class="tstr-0"/>
+    <span asp-validation-for="JSONinpt.PasteJSON"></span>
+
+    <input type="submit" asp-page-handler="Tpaste"/>
+</form>
+
+<p></p>
+<form enctype="multipart/form-data" method="post">
+    <dl>
+        <dt>
+            <label asp-for="JSONinpt.FormFile">File Upload</label>
+        </dt>
+        <dd>
+            <input asp-for="JSONinpt.FormFile" type="file" />
+            <span asp-validation-for="JSONinpt.FormFile"></span>
+        </dd>
+    </dl>
+    <input asp-page-handler="Upload" type="submit" value="Upload" />
+</form>
+
+<p class="result">
+    @Model.Result
+</p>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+}

@@ -21,7 +21,7 @@ namespace AppTools.Pages
         }
         
         /*OrderData testOData = new OrderData();*/
-        public IActionResult OnPostTest(OrderData orderData)    
+        public IActionResult OnPostTest(OrderData orderData)
         {
             Console.WriteLine($"\nPreValid {OrderData.SeqNoValue} and {OrderData.NumCount} were posted"); //test
             if (!ModelState.IsValid)
@@ -36,11 +36,19 @@ namespace AppTools.Pages
             testExpand.IterateValue(OrderData.NumCount, OrderData.SeqNoValue);
 
             /*Console.WriteLine($"Values {SeqNoValue} and {NumCount} were posted"); //test*/
+            testExpand.NextAlphNum(OrderData.NumCount, "bx6y9845");
 
             return RedirectToAction("Get");
         }
+
+        public IActionResult OnPostMethodTest()    
+        {
+            SketchPad testOperate = new SketchPad();
+            testOperate.ParseAnalyze();
+            return Page();
+        }
     }
-    public class TestThat {
+/*     public class TestThat {
         static void SubTest() {
             Expander testExpand = new Expander();
 
@@ -50,5 +58,5 @@ namespace AppTools.Pages
             System.Diagnostics.Debug.WriteLine("does this write anywhere?"); //test
         }
 
-    }
+    } */
 }
